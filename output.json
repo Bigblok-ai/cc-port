@@ -892,11 +892,11 @@
                       "name": "CC",
                       "stream_links": [
                         {
-                          "id": "lnk-b14bc05945",
-                          "name": "Chuối Già HD1",
+                          "id": "lnk-aa79648022",
+                          "name": "Chuối Tây HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -909,11 +909,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-c65a624da2",
-                          "name": "Chuối Già HD2",
+                          "id": "lnk-36aaed7dd9",
+                          "name": "Chuối Tây HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -926,11 +926,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-2a46d78baf",
-                          "name": "Chuối Già FHD",
+                          "id": "lnk-70e532cde3",
+                          "name": "Chuối Tây FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -957,7 +957,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_125601_0fe8ee77.png",
             "time": "03:00:00",
             "date": "02/12",
-            "blv": "Chuối Già",
+            "blv": "Chuối Tây",
             "is_live": false,
             "cate_type": "football"
           },
