@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -229,30 +229,30 @@
           }
         },
         {
-          "id": "cc-4c01ebccc5",
-          "name": "Zlin vs Plzen | 23:00 02/12",
+          "id": "cc-125da582b2",
+          "name": "Bayer Leverkusen vs RB Leipzig | 00:00 03/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-4c01ebccc5",
+              "id": "src-125da582b2",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-4c01ebccc5",
-                  "name": "Zlin vs Plzen",
+                  "id": "ct-125da582b2",
+                  "name": "Bayer Leverkusen vs RB Leipzig",
                   "streams": [
                     {
-                      "id": "st-4c01ebccc5",
+                      "id": "st-125da582b2",
                       "name": "CC",
                       "stream_links": [
                         {
@@ -314,22 +314,22 @@
             }
           ],
           "org_metadata": {
-            "league": "Cup",
-            "team_a": "Zlin",
-            "team_b": "Plzen",
-            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_134755_b99a69c0.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_132651_dd0369b5.png",
-            "time": "23:00:00",
-            "date": "02/12",
+            "league": "Cúp Đức",
+            "team_a": "Bayer Leverkusen",
+            "team_b": "RB Leipzig",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_125556_780bfce1.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_125557_d38d0dff.png",
+            "time": "00:00:00",
+            "date": "03/12",
             "blv": "Trốc Tru",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1648058_4ce57946_20261202.png?v=4ce57946",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1648351_0096dcab_20261202.png?v=0096dcab",
             "width": 1600,
             "height": 1200
           }
