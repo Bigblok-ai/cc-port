@@ -1722,8 +1722,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "cc-f0e0c35e0a",
-          "name": "TP. Hồ Chí Minh vs Ninh Bình FC | 16:30 03/12",
+          "id": "cc-4c2806f62a",
+          "name": "Công An Nhân Dân vs Vĩnh Long | 19:00 03/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1733,112 +1733,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f0e0c35e0a",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-f0e0c35e0a",
-                  "name": "TP. Hồ Chí Minh vs Ninh Bình FC",
-                  "streams": [
-                    {
-                      "id": "st-f0e0c35e0a",
-                      "name": "CC",
-                      "stream_links": [
-                        {
-                          "id": "lnk-54fbd1fdde",
-                          "name": "Chuối Kem HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-fc824527c7",
-                          "name": "Chuối Kem HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-262f74ad58",
-                          "name": "Chuối Kem FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bóng Chuyền Đại Hội",
-            "team_a": "TP. Hồ Chí Minh",
-            "team_b": "Ninh Bình FC",
-            "logo_a": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
-            "logo_b": "https://media.chuoichientv.net/media/20250912_195620_46ee0fc6.png",
-            "time": "16:30:00",
-            "date": "03/12",
-            "blv": "Chuối Kem",
-            "is_live": true,
-            "cate_type": "volleyball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/991060_bacda8de_20261203.png?v=bacda8de",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-4c2806f62a",
-          "name": "Công An Nhân Dân vs Vĩnh Long | 19:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1921,7 +1815,7 @@
             "time": "19:00:00",
             "date": "03/12",
             "blv": "Chuối Tây",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "volleyball"
           },
           "image": {
