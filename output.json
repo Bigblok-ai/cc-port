@@ -11,117 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "cc-453b69a42d",
-          "name": "Estrella Roja vs Real Espana | 08:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-453b69a42d",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-453b69a42d",
-                  "name": "Estrella Roja vs Real Espana",
-                  "streams": [
-                    {
-                      "id": "st-453b69a42d",
-                      "name": "CC",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a8999ff4a3",
-                          "name": "Chuối Sấy HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-9193bcd57f",
-                          "name": "Chuối Sấy HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-ec9dab93cc",
-                          "name": "Chuối Sấy FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Liga Nacional",
-            "team_a": "Estrella Roja",
-            "team_b": "Real Espana",
-            "logo_a": "https://media.api-sports.io/football/teams/28541.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_130636_8fa407c2.png",
-            "time": "08:00:00",
-            "date": "04/12",
-            "blv": "Chuối Sấy",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1653478_48b9a57f_20261204.png?v=48b9a57f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "cc-c092bfbcdf",
           "name": "Monterrey vs Guadalajara Chivas | 10:00 04/12",
@@ -150,11 +44,11 @@
                       "name": "CC",
                       "stream_links": [
                         {
-                          "id": "lnk-aa79648022",
-                          "name": "Chuối Tây HD1",
+                          "id": "lnk-54fbd1fdde",
+                          "name": "Chuối Kem HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -167,11 +61,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-36aaed7dd9",
-                          "name": "Chuối Tây HD2",
+                          "id": "lnk-fc824527c7",
+                          "name": "Chuối Kem HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -184,11 +78,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-70e532cde3",
-                          "name": "Chuối Tây FHD",
+                          "id": "lnk-262f74ad58",
+                          "name": "Chuối Kem FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -215,7 +109,7 @@
             "logo_b": "https://media.chuoichientv.net/media/20260724_223350_d469c078.png",
             "time": "10:00:00",
             "date": "04/12",
-            "blv": "Chuối Tây",
+            "blv": "Chuối Kem",
             "is_live": true,
             "cate_type": "football"
           },
