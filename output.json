@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -335,30 +335,30 @@
           }
         },
         {
-          "id": "cc-9883e4ba03",
-          "name": "Kelantan Red Warrior FC vs Negeri Sembilan | 20:00 04/12",
+          "id": "cc-122ae776cb",
+          "name": "Mali U17 vs Venezuela U17 | 20:00 04/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-9883e4ba03",
+              "id": "src-122ae776cb",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-9883e4ba03",
-                  "name": "Kelantan Red Warrior FC vs Negeri Sembilan",
+                  "id": "ct-122ae776cb",
+                  "name": "Mali U17 vs Venezuela U17",
                   "streams": [
                     {
-                      "id": "st-9883e4ba03",
+                      "id": "st-122ae776cb",
                       "name": "CC",
                       "stream_links": [
                         {
@@ -420,22 +420,22 @@
             }
           ],
           "org_metadata": {
-            "league": "VĐQG Malaysia",
-            "team_a": "Kelantan Red Warrior FC",
-            "team_b": "Negeri Sembilan",
-            "logo_a": "https://media.api-sports.io/football/teams/27373.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_133853_faf7b8c1.png",
+            "league": "World Cup - U17",
+            "team_a": "Mali U17",
+            "team_b": "Venezuela U17",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_145012_6032f6f5.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_145010_b7393fa7.png",
             "time": "20:00:00",
             "date": "04/12",
             "blv": "Chuối Lửa",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1601164_4ed6ac3f_20261204.png?v=4ed6ac3f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1653773_fb7114ad_20261204.png?v=fb7114ad",
             "width": 1600,
             "height": 1200
           }
