@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -118,112 +118,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1633952_a0967916_20261206.png?v=a0967916",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-8547cfa284",
-          "name": "Song Lam Nghe An vs Thanh Hóa | 18:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8547cfa284",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-8547cfa284",
-                  "name": "Song Lam Nghe An vs Thanh Hóa",
-                  "streams": [
-                    {
-                      "id": "st-8547cfa284",
-                      "name": "CC",
-                      "stream_links": [
-                        {
-                          "id": "lnk-96219b047b",
-                          "name": "Chuối Nhỏ HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-706932a60e",
-                          "name": "Chuối Nhỏ HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-ceeb11f873",
-                          "name": "Chuối Nhỏ FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "V.League 1",
-            "team_a": "Song Lam Nghe An",
-            "team_b": "Thanh Hóa",
-            "logo_a": "https://media.chuoichientv.net/media/20250817_040514_e14149ab.png",
-            "logo_b": "https://media.chuoichientv.net/media/20250817_040540_cdc05b23.png",
-            "time": "18:00:00",
-            "date": "06/12",
-            "blv": "Chuối Nhỏ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1633953_0e0666cf_20261206.png?v=0e0666cf",
             "width": 1600,
             "height": 1200
           }
@@ -468,11 +362,11 @@
                       "name": "CC",
                       "stream_links": [
                         {
-                          "id": "lnk-b14bc05945",
-                          "name": "Chuối Già HD1",
+                          "id": "lnk-a8999ff4a3",
+                          "name": "Chuối Sấy HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -485,11 +379,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-c65a624da2",
-                          "name": "Chuối Già HD2",
+                          "id": "lnk-9193bcd57f",
+                          "name": "Chuối Sấy HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -502,11 +396,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-2a46d78baf",
-                          "name": "Chuối Già FHD",
+                          "id": "lnk-ec9dab93cc",
+                          "name": "Chuối Sấy FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -533,7 +427,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_133422_f8f6e27d.png",
             "time": "20:00:00",
             "date": "06/12",
-            "blv": "Chuối Già",
+            "blv": "Chuối Sấy",
             "is_live": true,
             "cate_type": "football"
           },
