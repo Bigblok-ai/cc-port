@@ -335,112 +335,6 @@
           }
         },
         {
-          "id": "cc-2a08e4be50",
-          "name": "Mali U17 vs Senegal U17 | 22:00 07/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-2a08e4be50",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-2a08e4be50",
-                  "name": "Mali U17 vs Senegal U17",
-                  "streams": [
-                    {
-                      "id": "st-2a08e4be50",
-                      "name": "CC",
-                      "stream_links": [
-                        {
-                          "id": "lnk-96219b047b",
-                          "name": "Chuối Nhỏ HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-706932a60e",
-                          "name": "Chuối Nhỏ HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-ceeb11f873",
-                          "name": "Chuối Nhỏ FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "World Cup - U17",
-            "team_a": "Mali U17",
-            "team_b": "Senegal U17",
-            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_145012_6032f6f5.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_145011_b29fc168.png",
-            "time": "22:00:00",
-            "date": "07/12",
-            "blv": "Chuối Nhỏ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1654352_9be55728_20261207.png?v=9be55728",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "cc-5feaa1f436",
           "name": "Al-Qadisiyah FC vs Al Shamal | 23:00 07/12",
           "type": "single",
@@ -892,112 +786,6 @@
                       "name": "CC",
                       "stream_links": [
                         {
-                          "id": "lnk-96219b047b",
-                          "name": "Chuối Nhỏ HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-706932a60e",
-                          "name": "Chuối Nhỏ HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-ceeb11f873",
-                          "name": "Chuối Nhỏ FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Champions League",
-            "team_a": "Al-Hilal Saudi FC",
-            "team_b": "Al Ain",
-            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_131436_f3e8c8f3.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_125815_c1ce473c.png",
-            "time": "01:15:00",
-            "date": "08/12",
-            "blv": "Chuối Nhỏ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1630003_4ef956c5_20261207.png?v=4ef956c5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-f78e235ecf",
-          "name": "Al Sadd vs Al Quwa Al Jawiya | 01:15 08/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f78e235ecf",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-f78e235ecf",
-                  "name": "Al Sadd vs Al Quwa Al Jawiya",
-                  "streams": [
-                    {
-                      "id": "st-f78e235ecf",
-                      "name": "CC",
-                      "stream_links": [
-                        {
                           "id": "lnk-e27b03ef2f",
                           "name": "Chuối Chao HD1",
                           "type": "hls",
@@ -1057,10 +845,10 @@
           ],
           "org_metadata": {
             "league": "AFC Champions League",
-            "team_a": "Al Sadd",
-            "team_b": "Al Quwa Al Jawiya",
-            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_130843_c56f6979.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_134452_63445003.png",
+            "team_a": "Al-Hilal Saudi FC",
+            "team_b": "Al Ain",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_131436_f3e8c8f3.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_125815_c1ce473c.png",
             "time": "01:15:00",
             "date": "08/12",
             "blv": "Chuối Chao",
@@ -1071,7 +859,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1630004_97f3d0f6_20261207.png?v=97f3d0f6",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1630003_4ef956c5_20261207.png?v=4ef956c5",
             "width": 1600,
             "height": 1200
           }
