@@ -229,112 +229,6 @@
           }
         },
         {
-          "id": "cc-e7d72c9e39",
-          "name": "AEK Athens U19 vs Galatasaray U19 | 18:00 08/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e7d72c9e39",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-e7d72c9e39",
-                  "name": "AEK Athens U19 vs Galatasaray U19",
-                  "streams": [
-                    {
-                      "id": "st-e7d72c9e39",
-                      "name": "CC",
-                      "stream_links": [
-                        {
-                          "id": "lnk-15d5e70700",
-                          "name": "Chuối Lá HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-0001f270a8",
-                          "name": "Chuối Lá HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-e91447f6ff",
-                          "name": "Chuối Lá FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Youth League",
-            "team_a": "AEK Athens U19",
-            "team_b": "Galatasaray U19",
-            "logo_a": "https://media.api-sports.io/football/teams/7944.png",
-            "logo_b": "https://media.api-sports.io/football/teams/7900.png",
-            "time": "18:00:00",
-            "date": "08/12",
-            "blv": "Chuối Lá",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1637397_81b35ab3_20261208.png?v=81b35ab3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "cc-361cf3bdea",
           "name": "Barcelona U19 vs Manchester City U19 | 18:00 08/12",
           "type": "single",
@@ -547,8 +441,8 @@
           }
         },
         {
-          "id": "cc-69b831c799",
-          "name": "Napoli U19 vs Club Brugge U19 | 20:00 08/12",
+          "id": "cc-f084c23a1c",
+          "name": "Manchester United U19 vs RB Leipzig U19 | 21:00 08/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -562,15 +456,15 @@
           ],
           "sources": [
             {
-              "id": "src-69b831c799",
+              "id": "src-f084c23a1c",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-69b831c799",
-                  "name": "Napoli U19 vs Club Brugge U19",
+                  "id": "ct-f084c23a1c",
+                  "name": "Manchester United U19 vs RB Leipzig U19",
                   "streams": [
                     {
-                      "id": "st-69b831c799",
+                      "id": "st-f084c23a1c",
                       "name": "CC",
                       "stream_links": [
                         {
@@ -633,119 +527,13 @@
           ],
           "org_metadata": {
             "league": "UEFA Youth League",
-            "team_a": "Napoli U19",
-            "team_b": "Club Brugge U19",
-            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_143938_c0677750.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_134408_a84a0354.png",
-            "time": "20:00:00",
-            "date": "08/12",
-            "blv": "Chuối Già",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1637403_c1415e7b_20261208.png?v=c1415e7b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-f084c23a1c",
-          "name": "Manchester United U19 vs RB Leipzig U19 | 21:00 08/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-f084c23a1c",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-f084c23a1c",
-                  "name": "Manchester United U19 vs RB Leipzig U19",
-                  "streams": [
-                    {
-                      "id": "st-f084c23a1c",
-                      "name": "CC",
-                      "stream_links": [
-                        {
-                          "id": "lnk-b86fc8933e",
-                          "name": "Trốc Tru HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-ca6424e649",
-                          "name": "Trốc Tru HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-24863c2dbc",
-                          "name": "Trốc Tru FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Youth League",
             "team_a": "Manchester United U19",
             "team_b": "RB Leipzig U19",
             "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_134419_6dff7e1a.png",
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_134128_8f874a39.png",
             "time": "21:00:00",
             "date": "08/12",
-            "blv": "Trốc Tru",
+            "blv": "Chuối Già",
             "is_live": false,
             "cate_type": "football"
           },
@@ -998,11 +786,11 @@
                       "name": "CC",
                       "stream_links": [
                         {
-                          "id": "lnk-15d5e70700",
-                          "name": "Chuối Lá HD1",
+                          "id": "lnk-b86fc8933e",
+                          "name": "Trốc Tru HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1015,11 +803,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-0001f270a8",
-                          "name": "Chuối Lá HD2",
+                          "id": "lnk-ca6424e649",
+                          "name": "Trốc Tru HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1032,11 +820,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-e91447f6ff",
-                          "name": "Chuối Lá FHD",
+                          "id": "lnk-24863c2dbc",
+                          "name": "Trốc Tru FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1063,7 +851,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png",
             "time": "23:00:00",
             "date": "08/12",
-            "blv": "Chuối Lá",
+            "blv": "Trốc Tru",
             "is_live": false,
             "cate_type": "football"
           },
