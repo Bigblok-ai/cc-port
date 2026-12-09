@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -229,30 +229,30 @@
           }
         },
         {
-          "id": "cc-8f777fc593",
-          "name": "Liverpool U19 vs Porto U19 | 22:00 09/12",
+          "id": "cc-af0b0bb6a9",
+          "name": "PSV U19 vs Atlético Madrid U19 | 22:00 09/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-8f777fc593",
+              "id": "src-af0b0bb6a9",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-8f777fc593",
-                  "name": "Liverpool U19 vs Porto U19",
+                  "id": "ct-af0b0bb6a9",
+                  "name": "PSV U19 vs Atlético Madrid U19",
                   "streams": [
                     {
-                      "id": "st-8f777fc593",
+                      "id": "st-af0b0bb6a9",
                       "name": "CC",
                       "stream_links": [
                         {
@@ -315,21 +315,21 @@
           ],
           "org_metadata": {
             "league": "UEFA Youth League",
-            "team_a": "Liverpool U19",
-            "team_b": "Porto U19",
-            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_134413_fb7df29e.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_144827_1c151718.png",
+            "team_a": "PSV U19",
+            "team_b": "Atlético Madrid U19",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_134421_887c168a.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_134407_3f128115.png",
             "time": "22:00:00",
             "date": "09/12",
             "blv": "Chuối Sấy",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1637411_c4c9b42c_20261209.png?v=c4c9b42c",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1637412_fd539def_20261209.png?v=fd539def",
             "width": 1600,
             "height": 1200
           }
