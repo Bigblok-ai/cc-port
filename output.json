@@ -519,11 +519,11 @@
                       "name": "CC",
                       "stream_links": [
                         {
-                          "id": "lnk-0b70f9c446",
-                          "name": "Chuối Lửa HD1",
+                          "id": "lnk-e27b03ef2f",
+                          "name": "Chuối Chao HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -536,11 +536,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-61c9b0c462",
-                          "name": "Chuối Lửa HD2",
+                          "id": "lnk-e97f9e8cee",
+                          "name": "Chuối Chao HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -553,11 +553,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-84c6ebfd3b",
-                          "name": "Chuối Lửa FHD",
+                          "id": "lnk-582600ada5",
+                          "name": "Chuối Chao FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -584,7 +584,7 @@
             "logo_b": "https://media.chuoichientv.net/media/20251001_010752_94208e5e.png",
             "time": "08:00:00",
             "date": "13/12",
-            "blv": "Chuối Lửa",
+            "blv": "Chuối Chao",
             "is_live": false,
             "cate_type": "football"
           },
