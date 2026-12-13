@@ -441,8 +441,8 @@
           }
         },
         {
-          "id": "cc-88bf19793b",
-          "name": "Lyon vs Marseille | 02:45 14/12",
+          "id": "cc-621c75e04b",
+          "name": "Real Madrid vs Osasuna | 03:00 14/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -456,15 +456,15 @@
           ],
           "sources": [
             {
-              "id": "src-88bf19793b",
+              "id": "src-621c75e04b",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-88bf19793b",
-                  "name": "Lyon vs Marseille",
+                  "id": "ct-621c75e04b",
+                  "name": "Real Madrid vs Osasuna",
                   "streams": [
                     {
-                      "id": "st-88bf19793b",
+                      "id": "st-621c75e04b",
                       "name": "CC",
                       "stream_links": [
                         {
@@ -526,112 +526,6 @@
             }
           ],
           "org_metadata": {
-            "league": "Ligue 1",
-            "team_a": "Lyon",
-            "team_b": "Marseille",
-            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_125510_354c7ad3.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_125511_cf0f54fc.png",
-            "time": "02:45:00",
-            "date": "14/12",
-            "blv": "Chuối Kem",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1552854_ff64b4cd_20261214.png?v=ff64b4cd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "cc-621c75e04b",
-          "name": "Real Madrid vs Osasuna | 03:00 14/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-621c75e04b",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-621c75e04b",
-                  "name": "Real Madrid vs Osasuna",
-                  "streams": [
-                    {
-                      "id": "st-621c75e04b",
-                      "name": "CC",
-                      "stream_links": [
-                        {
-                          "id": "lnk-15d5e70700",
-                          "name": "Chuối Lá HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-0001f270a8",
-                          "name": "Chuối Lá HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-e91447f6ff",
-                          "name": "Chuối Lá FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
             "league": "La Liga",
             "team_a": "Real Madrid",
             "team_b": "Osasuna",
@@ -639,7 +533,7 @@
             "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_125628_bbcb0ab0.png",
             "time": "03:00:00",
             "date": "14/12",
-            "blv": "Chuối Lá",
+            "blv": "Chuối Kem",
             "is_live": false,
             "cate_type": "football"
           },
