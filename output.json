@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -335,30 +335,30 @@
           }
         },
         {
-          "id": "cc-c148d9065c",
-          "name": "Al Saqer vs Al Zulfi | 21:50 14/12",
+          "id": "cc-e8f35f0b3f",
+          "name": "Kerala Blasters vs Minerva Punjab | 21:00 14/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-c148d9065c",
+              "id": "src-e8f35f0b3f",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-c148d9065c",
-                  "name": "Al Saqer vs Al Zulfi",
+                  "id": "ct-e8f35f0b3f",
+                  "name": "Kerala Blasters vs Minerva Punjab",
                   "streams": [
                     {
-                      "id": "st-c148d9065c",
+                      "id": "st-e8f35f0b3f",
                       "name": "CC",
                       "stream_links": [
                         {
@@ -420,22 +420,22 @@
             }
           ],
           "org_metadata": {
-            "league": "Hạng Nhất Ả Rập",
-            "team_a": "Al Saqer",
-            "team_b": "Al Zulfi",
-            "logo_a": "https://media.api-sports.io/football/teams/27480.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_134015_93879a1c.png",
-            "time": "21:50:00",
+            "league": "Indian Super League",
+            "team_a": "Kerala Blasters",
+            "team_b": "Minerva Punjab",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_134732_a038a95b.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_134730_1dfa7d00.png",
+            "time": "21:00:00",
             "date": "14/12",
             "blv": "Chuối Lá",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1604098_6e41f284_20261214.png?v=6e41f284",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1642219_43160316_20261214.png?v=43160316",
             "width": 1600,
             "height": 1200
           }
