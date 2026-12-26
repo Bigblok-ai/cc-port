@@ -227,49 +227,40 @@
             "width": 1600,
             "height": 1200
           }
-        }
-      ]
-    },
-    {
-      "id": "cate_volleyball",
-      "name": "🏅 Volleyball (2 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
+        },
         {
-          "id": "cc-31941bd263",
-          "name": "Gunma Bank Green Wings W vs NEC Red Rockets W | 11:05 27/12",
+          "id": "cc-af1de52bd4",
+          "name": "Buriram United vs Bangkok United | 18:00 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-31941bd263",
+              "id": "src-af1de52bd4",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-31941bd263",
-                  "name": "Gunma Bank Green Wings W vs NEC Red Rockets W",
+                  "id": "ct-af1de52bd4",
+                  "name": "Buriram United vs Bangkok United",
                   "streams": [
                     {
-                      "id": "st-31941bd263",
+                      "id": "st-af1de52bd4",
                       "name": "CC",
                       "stream_links": [
                         {
-                          "id": "lnk-aa79648022",
-                          "name": "Chuối Tây HD1",
+                          "id": "lnk-15d5e70700",
+                          "name": "Chuối Lá HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -282,11 +273,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-36aaed7dd9",
-                          "name": "Chuối Tây HD2",
+                          "id": "lnk-0001f270a8",
+                          "name": "Chuối Lá HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -299,11 +290,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-70e532cde3",
-                          "name": "Chuối Tây FHD",
+                          "id": "lnk-e91447f6ff",
+                          "name": "Chuối Lá FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -323,51 +314,51 @@
             }
           ],
           "org_metadata": {
-            "league": "SV.League W",
-            "team_a": "Gunma Bank Green Wings W",
-            "team_b": "NEC Red Rockets W",
-            "logo_a": "https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png",
-            "logo_b": "https://media.chuoichientv.net/media/20251016_221735_399f5cd5.png",
-            "time": "11:05:00",
-            "date": "27/12",
-            "blv": "Chuối Tây",
-            "is_live": true,
-            "cate_type": "volleyball"
+            "league": "Thai League 1",
+            "team_a": "Buriram United",
+            "team_b": "Bangkok United",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_131733_ebcabb99.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_131731_12484204.png",
+            "time": "18:00:00",
+            "date": "26/12",
+            "blv": "Chuối Lá",
+            "is_live": false,
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/998094_8cfbb230_20261226.png?v=8cfbb230",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1598126_697eb754_20261226.png?v=697eb754",
             "width": 1600,
             "height": 1200
           }
         },
         {
-          "id": "cc-45e5273db3",
-          "name": "Astemo Rivale Ibaraki W vs Okayama Seagulls W | 12:05 27/12",
+          "id": "cc-25a6d5b603",
+          "name": "Port FC vs Uthai Thani | 19:00 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-45e5273db3",
+              "id": "src-25a6d5b603",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-45e5273db3",
-                  "name": "Astemo Rivale Ibaraki W vs Okayama Seagulls W",
+                  "id": "ct-25a6d5b603",
+                  "name": "Port FC vs Uthai Thani",
                   "streams": [
                     {
-                      "id": "st-45e5273db3",
+                      "id": "st-25a6d5b603",
                       "name": "CC",
                       "stream_links": [
                         {
@@ -429,22 +420,446 @@
             }
           ],
           "org_metadata": {
-            "league": "SV.League W",
-            "team_a": "Astemo Rivale Ibaraki W",
-            "team_b": "Okayama Seagulls W",
-            "logo_a": "https://media.chuoichientv.net/media/20261217_203940_62f2eb34.png",
-            "logo_b": "https://media.chuoichientv.net/media/20251009_205314_04bcc920.png",
-            "time": "12:05:00",
-            "date": "27/12",
+            "league": "Thai League 1",
+            "team_a": "Port FC",
+            "team_b": "Uthai Thani",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_131734_5b38fa5e.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_131737_d528e9c5.png",
+            "time": "19:00:00",
+            "date": "26/12",
             "blv": "Chuối Lửa",
-            "is_live": true,
-            "cate_type": "volleyball"
+            "is_live": false,
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/993615_7bf5c74d_20261226.png?v=7bf5c74d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1598124_b58cf891_20261226.png?v=b58cf891",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "cc-9754118127",
+          "name": "TP. Hồ Chí Minh vs Trường Tươi Đồng Nai | 19:15 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9754118127",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-9754118127",
+                  "name": "TP. Hồ Chí Minh vs Trường Tươi Đồng Nai",
+                  "streams": [
+                    {
+                      "id": "st-9754118127",
+                      "name": "CC",
+                      "stream_links": [
+                        {
+                          "id": "lnk-aa79648022",
+                          "name": "Chuối Tây HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-36aaed7dd9",
+                          "name": "Chuối Tây HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-70e532cde3",
+                          "name": "Chuối Tây FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V.League 1",
+            "team_a": "TP. Hồ Chí Minh",
+            "team_b": "Trường Tươi Đồng Nai",
+            "logo_a": "https://media.chuoichientv.net/media/20260417_091125_e069e829.png",
+            "logo_b": "https://media.chuoichientv.net/media/20251121_155919_59876ece.png",
+            "time": "19:15:00",
+            "date": "26/12",
+            "blv": "Chuối Tây",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1633969_36d90529_20261226.png?v=36d90529",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "cc-aef384aaaf",
+          "name": "Aston Villa vs Leeds | 19:30 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-aef384aaaf",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-aef384aaaf",
+                  "name": "Aston Villa vs Leeds",
+                  "streams": [
+                    {
+                      "id": "st-aef384aaaf",
+                      "name": "CC",
+                      "stream_links": [
+                        {
+                          "id": "lnk-96219b047b",
+                          "name": "Chuối Nhỏ HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-706932a60e",
+                          "name": "Chuối Nhỏ HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-ceeb11f873",
+                          "name": "Chuối Nhỏ FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại Hạng Anh",
+            "team_a": "Aston Villa",
+            "team_b": "Leeds",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png",
+            "time": "19:30:00",
+            "date": "26/12",
+            "blv": "Chuối Nhỏ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1557527_d6b232f6_20261226.png?v=d6b232f6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "cc-f2659fe41d",
+          "name": "Everton vs Sunderland | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f2659fe41d",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-f2659fe41d",
+                  "name": "Everton vs Sunderland",
+                  "streams": [
+                    {
+                      "id": "st-f2659fe41d",
+                      "name": "CC",
+                      "stream_links": [
+                        {
+                          "id": "lnk-54fbd1fdde",
+                          "name": "Chuối Kem HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-fc824527c7",
+                          "name": "Chuối Kem HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-262f74ad58",
+                          "name": "Chuối Kem FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại Hạng Anh",
+            "team_a": "Everton",
+            "team_b": "Sunderland",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_125548_7d798d13.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_130856_4ebea02c.png",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "Chuối Kem",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1557530_9522f0fa_20261226.png?v=9522f0fa",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "cc-f96b16162a",
+          "name": "Tottenham vs Bournemouth | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f96b16162a",
+              "name": "ChuoiChienTV",
+              "contents": [
+                {
+                  "id": "ct-f96b16162a",
+                  "name": "Tottenham vs Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-f96b16162a",
+                      "name": "CC",
+                      "stream_links": [
+                        {
+                          "id": "lnk-15d5e70700",
+                          "name": "Chuối Lá HD1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-0001f270a8",
+                          "name": "Chuối Lá HD2",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-e91447f6ff",
+                          "name": "Chuối Lá FHD",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://fhd-01.cctvsignal.xyz/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại Hạng Anh",
+            "team_a": "Tottenham",
+            "team_b": "Bournemouth",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_125545_e668d998.png",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "Chuối Lá",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1557536_f7f5e054_20261226.png?v=f7f5e054",
             "width": 1600,
             "height": 1200
           }
