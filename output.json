@@ -11,14 +11,14 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "cc-6c627148c0",
-          "name": "Al Arabi vs Al Hussein | 20:00 29/12",
+          "id": "cc-99b34f2eb4",
+          "name": "El Geish vs Ceramica Cleopatra | 22:00 29/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -32,23 +32,23 @@
           ],
           "sources": [
             {
-              "id": "src-6c627148c0",
+              "id": "src-99b34f2eb4",
               "name": "ChuoiChienTV",
               "contents": [
                 {
-                  "id": "ct-6c627148c0",
-                  "name": "Al Arabi vs Al Hussein",
+                  "id": "ct-99b34f2eb4",
+                  "name": "El Geish vs Ceramica Cleopatra",
                   "streams": [
                     {
-                      "id": "st-6c627148c0",
+                      "id": "st-99b34f2eb4",
                       "name": "CC",
                       "stream_links": [
                         {
-                          "id": "lnk-96219b047b",
-                          "name": "Chuối Nhỏ HD1",
+                          "id": "lnk-aa79648022",
+                          "name": "Chuối Tây HD1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -61,11 +61,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-706932a60e",
-                          "name": "Chuối Nhỏ HD2",
+                          "id": "lnk-36aaed7dd9",
+                          "name": "Chuối Tây HD2",
                           "type": "hls",
                           "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8",
+                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -78,11 +78,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-ceeb11f873",
-                          "name": "Chuối Nhỏ FHD",
+                          "id": "lnk-70e532cde3",
+                          "name": "Chuối Tây FHD",
                           "type": "hls",
                           "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
+                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -102,14 +102,14 @@
             }
           ],
           "org_metadata": {
-            "league": "VĐQG Jordan",
-            "team_a": "Al Arabi",
-            "team_b": "Al Hussein",
-            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_142840_3eda510e.png",
-            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_130552_11c3b1f7.png",
-            "time": "20:00:00",
+            "league": "Ngoại Hạng Ai Cập",
+            "team_a": "El Geish",
+            "team_b": "Ceramica Cleopatra",
+            "logo_a": "https://media.chuoichientv.net/media/uploads/20250623_130125_26b2bc27.png",
+            "logo_b": "https://media.chuoichientv.net/media/uploads/20250623_130129_9aae3cbc.png",
+            "time": "22:00:00",
             "date": "29/12",
-            "blv": "Chuối Nhỏ",
+            "blv": "Chuối Tây",
             "is_live": true,
             "cate_type": "football"
           },
@@ -117,7 +117,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1649652_be88fd20_20261229.png?v=be88fd20",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/1612328_a79cd09a_20261229.png?v=a79cd09a",
             "width": 1600,
             "height": 1200
           }
@@ -236,10 +236,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -322,7 +322,7 @@
             "time": "22:45:00",
             "date": "29/12",
             "blv": "Chuối Nhỏ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
