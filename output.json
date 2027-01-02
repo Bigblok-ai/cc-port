@@ -1828,112 +1828,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "cc-eb377b0dff",
-          "name": "Washington Wizards vs San Antonio Spurs | 05:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-eb377b0dff",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-eb377b0dff",
-                  "name": "Washington Wizards vs San Antonio Spurs",
-                  "streams": [
-                    {
-                      "id": "st-eb377b0dff",
-                      "name": "CC",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d0842346ac",
-                          "name": "Chuối Minh HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiminh/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-32959e01c2",
-                          "name": "Chuối Minh HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoiminhhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f3007ebc16",
-                          "name": "Chuối Minh FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiminhhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NBA Nhà Nghề Mỹ",
-            "team_a": "Washington Wizards",
-            "team_b": "San Antonio Spurs",
-            "logo_a": "https://media.chuoichientv.net/media/20251111_181414_500309a3.png",
-            "logo_b": "https://media.chuoichientv.net/media/20251111_181414_2f257a37.png",
-            "time": "05:00:00",
-            "date": "02/01",
-            "blv": "Chuối Minh",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/997425_07aa7455_20270102.png?v=07aa7455",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "cc-950d186efc",
           "name": "Detroit Pistons vs Orlando Magic | 07:30 02/01",
           "type": "single",
@@ -2153,10 +2047,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2239,7 +2133,7 @@
             "time": "09:30:00",
             "date": "02/01",
             "blv": "Chuối Lửa",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
