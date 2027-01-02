@@ -1822,117 +1822,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "cc-c9af00b2cb",
-          "name": "Houston Rockets vs Dallas Mavericks | 08:30 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c9af00b2cb",
-              "name": "ChuoiChienTV",
-              "contents": [
-                {
-                  "id": "ct-c9af00b2cb",
-                  "name": "Houston Rockets vs Dallas Mavericks",
-                  "streams": [
-                    {
-                      "id": "st-c9af00b2cb",
-                      "name": "CC",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d0842346ac",
-                          "name": "Chuối Minh HD1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiminh/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-32959e01c2",
-                          "name": "Chuối Minh HD2",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoiminhhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f3007ebc16",
-                          "name": "Chuối Minh FHD",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://gckc0525.edgemaxcdn.org/live/chuoiminhhd/playlist.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://fhd-01.cctvsignal.xyz/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NBA Nhà Nghề Mỹ",
-            "team_a": "Houston Rockets",
-            "team_b": "Dallas Mavericks",
-            "logo_a": "https://media.chuoichientv.net/media/20251112_233953_92908a8b.png",
-            "logo_b": "https://media.chuoichientv.net/media/20251112_234145_607d5ad6.png",
-            "time": "08:30:00",
-            "date": "02/01",
-            "blv": "Chuối Minh",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/cc-port/refs/heads/main/thumbs/996344_36801ce4_20270102.png?v=36801ce4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "cc-99c36f9c51",
           "name": "Utah Jazz vs Boston Celtics | 09:30 02/01",
